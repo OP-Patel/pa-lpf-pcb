@@ -1,4 +1,4 @@
-# pa-lpf-pcb
+# Power Amplifier + Low Pass Filter PCB Design
 
 ## Class E Power Amplifier and seven-stage maximally flat Low Pass Filter
 
